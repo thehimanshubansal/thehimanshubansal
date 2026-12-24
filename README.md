@@ -36,10 +36,10 @@ digital ecosystems.
 
 I build things that shouldn't work on paper — then make them work in production.
 
-Somewhere between a **poet** who romanticises loss functions and a **plumber** who fixes leaks in production at 3AM.
+Somewhere between a **learner** who picks up loss functions (the knowledge) and a **plumber** who fixes leaks in production at 3AM (the execution). 
 
 Currently obsessed with:
-`RAG` · `Vision AI` · `agents that ship`
+`RAG` · `Vision AI` · `MLLMs` · `agents that ship`
 
 ```yaml
 brain:   AI/ML systems
